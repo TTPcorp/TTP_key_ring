@@ -59,3 +59,4 @@ Qué se ha hecho y para qué, en dos o tres frases.
 | [0018](0018-2026-11-26-flujo-auto-type.md) | 2026-11-26 | Flujo de auto-type en la app: atajo, selector de entradas y avisos | 2 |
 | [0019](0019-2026-11-26-formulario-auto-type.md) | 2026-11-26 | Ventanas asociadas y secuencia de auto-type en el formulario | 2 |
 | [0020](0020-2026-11-26-fase-puesta-a-prueba.md) | 2026-11-26 | Nueva Fase 5 en la hoja de ruta: puesta a prueba | 5 |
+| [0021](0021-2026-12-16-avisos-serde-json.md) | 2026-12-16 | Avisos de seguridad en `serde_json` y crates retirados | Transversal |

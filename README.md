@@ -167,6 +167,9 @@ Leyenda: ✅ hecho · 🚧 en curso · ⬜ pendiente. Cada avance tiene su infor
 
 **Fases 3–5:** sin empezar.
 
+**Mantenimiento**
+- ✅ Avisos de seguridad en `serde_json` y crates retirados (`serde`, `pin-project-lite`): actualizados en `Cargo.lock`; cargo-deny vuelve a estar en verde ([0021](informes/0021-2026-12-16-avisos-serde-json.md))
+
 ## Hoja de ruta
 
 Importancia: **Crítica** (bloquea lo demás o compromete la seguridad) · **Alta** · **Media** · **Baja**.
