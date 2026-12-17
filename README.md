@@ -169,6 +169,7 @@ Leyenda: ✅ hecho · 🚧 en curso · ⬜ pendiente. Cada avance tiene su infor
 
 **Mantenimiento**
 - ✅ Avisos de seguridad en `serde_json` y crates retirados (`serde`, `pin-project-lite`): actualizados en `Cargo.lock`; cargo-deny vuelve a estar en verde ([0021](informes/0021-2026-12-16-avisos-serde-json.md))
+- ✅ Actualizaciones de Dependabot fusionadas: Tauri 2.13, `rand`, `zxcvbn`, Svelte, Vite y `actions/setup-node`; `windows-sys` 0.101 espera a la prueba manual en Windows ([0022](informes/0022-2026-12-17-actualizaciones-dependabot.md))
 
 ## Hoja de ruta
 
